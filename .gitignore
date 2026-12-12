@@ -1,0 +1,17 @@
+data/raw/
+data/processed/
+
+# Quarto generated files
+.quarto/
+_site/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Credentials
+.env
