@@ -200,7 +200,7 @@ Georgia, Florida, and Texas, all states with Republican gerrymanders, retained t
 
 The changes between 2024 and 2026 demonstrate that partisan representation advantages are not necessarily permanent and can be sensitive to shifts in the electoral environment, even over a short period. While some states maintained substantial partisan advantages despite changing electoral conditions, others experienced significant reversals. North Carolina is of particular interest, having experienced a substantial reversal in partisan representation, shifting from approximately 3.8 additional Republican districts relative to the proportional benchmark in 2024 to 2.9 fewer Republican seats in 2026. This suggests that a congressional map designed to secure a substantial Republican majority ultimately backfired under changing electoral conditions.
 
-## 7. When Gerrymandering Backfires
+## When Gerrymandering Backfires
 
 ![District-level partisan shifts between the 2024 presidential and 2026 House elections in North Carolina and Florida.](images/dist_level.png){width=90% fig-align="center"}
 
@@ -214,7 +214,7 @@ The figure above shows the electoral breaking points at which the gerrymander's 
 
 Florida's gerrymander was relatively close to breaking. If Florida's popular vote had shifted about 1.5 percentage points, Republicans would have won 15 seats, five fewer than the 20 they won in November. An overall shift of 4.2 points to the Democrats would have broken the gerrymander altogether, with the Democrats winning the majority of seats. Texas's map was also 4.2 points from breaking, and most remarkable of all, it would have taken the Democrats winning Georgia's popular vote by nearly 20 points for the party to win the majority of seats, showcasing the durability of its gerrymander. Despite North Carolina and Georgia both being closely divided swing states, Georgia's gerrymander is much more stable, likely because it gives Democrats five safe seats compared to North Carolina's three, leaving Republicans more room to lose in Georgia.
 
-## 8. Conclusion
+## Conclusion
 
 The project found that partisan advantages embedded in congressional maps can be highly sensitive to changes in the national electoral environment, particularly when a party's advantage relies on maintaining narrow margins across multiple districts. For example, overlooked decisions that are seen as inconsequential can actually have a significant impact, such as the decision to draw three or four safe seats, as was the case for the Republicans in North Carolina. In the end, their decision to draw three seats likely contributed to the gerrymander failing. If North Carolina had followed Georgia's lead, drawing five safe Democratic districts, it might have been more resilient to the electoral shifts observed in 2026.
 

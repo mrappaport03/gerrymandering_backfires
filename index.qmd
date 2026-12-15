@@ -1,0 +1,73 @@
+---
+title: "When Gerrymandering Backfires"
+subtitle: "Evaluating Partisan Advantage and Electoral Vulnerability in U.S. Congressional Maps"
+author: "Mark Rappaport · Georgetown University · DSAN 5000"
+body-classes: homepage
+toc: false
+---
+
+![2024 to 2026 Shift By Congressional District](images/swing_2024_2026.png)
+
+## Introduction
+
+Gerrymandering is the practice of manipulating electoral district boundaries to favor one political party. While the practice goes back to the early 19th century, it has picked up steam in recent election cycles with states redrawing maps more frequently and with the intention of squeezing as many seats as possible.
+
+<b>But what happens when the political environment changes? Can congressional maps designed to maximize partisan advantage become electoral liabilities?</b>
+
+This project examines the relationship between congressional district geography, demographic characteristics, electoral competitiveness, and partisan representation. Using data from 429 congressional districts across 44 states and election results from 2020, 2024, and 2026, the project explores the geographic and demographic characteristics of congressional districts and how partisan advantages emerge, how durable they are, and under what electoral conditions they may falter.
+
+![The original “Gerry-mander” political cartoon, 1812. Credit: Library of Congress.](images/gerry_final.png){width=40% fig-align="center"}
+
+[Read the Full Report →](report.qmd){.btn .btn-primary}
+
+## Research Questions
+- How does partisan composition influence district competitiveness?
+- How do aggressive gerrymanders react to electoral shifts, such as the 2026 Midterms? Do some shift more than others?
+- Can congressional districts be grouped into distinct geographic and demographic profiles through clustering?
+- To what extent can geographic and demographic characteristics explain electoral competitiveness, and which factors are statistically significant?
+- How do statewide electoral preferences translate into congressional representation?
+- How does the geographic distribution of voters and the construction of electoral districts influence partisan representation, district competitiveness, and electoral risk?
+
+## Literature Review
+
+### Political Geography and Electoral Bias
+
+- Chen and Rodden (2013)
+- Geographic concentration of voters and its relationship
+  with partisan electoral bias.
+- Relevance: district geography, voter density, and
+  partisan representation.
+
+### Measuring Partisan Advantage
+
+- McGhee (2014)
+- Measurement of partisan bias in single-member
+  electoral districts.
+- Relevance: evaluating the magnitude and durability
+  of partisan advantages.
+
+### The Efficiency Gap
+
+- Stephanopoulos and McGhee (2015)
+- Measuring partisan advantage through wasted votes,
+  packing, and cracking.
+- Relevance: evaluating partisan asymmetry and
+  changes in electoral advantage.
+
+## References
+
+Chen, J., & Rodden, J. (2013). Unintentional
+gerrymandering: Political geography and electoral
+bias in legislatures. *Quarterly Journal of Political
+Science, 8*(3), 239–269.
+[Publication](https://doi.org/10.1561/100.00012033)
+
+McGhee, E. (2014). Measuring partisan bias in
+single-member district electoral systems.
+*Legislative Studies Quarterly, 39*(1), 55–85.
+[Publication](https://doi.org/10.1111/lsq.12033)
+
+Stephanopoulos, N. O., & McGhee, E. M. (2015).
+Partisan gerrymandering and the efficiency gap.
+*University of Chicago Law Review, 82*(2), 831–900.
+[Publication](https://chicagounbound.uchicago.edu/uclrev/vol82/iss2/4/)

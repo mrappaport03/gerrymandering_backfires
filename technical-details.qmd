@@ -1,0 +1,23 @@
+---
+title: "Technical Details"
+toc: false
+---
+
+## Data Preparation
+
+- [Data Collection](technical/data-collection.ipynb)
+- [Data Cleaning & Feature Engineering](technical/data-cleaning.ipynb)
+
+## Statistical Analysis & Modeling
+
+- [EDA & Unsupervised Learning](technical/eda-unsupervised.ipynb)
+- [Supervised Learning](technical/supervised-learning.ipynb)
+
+## Electoral Analysis
+
+- [Partisan Electoral Analysis](technical/partisan-analysis.ipynb)
+
+## Project Documentation
+
+- [LLM Usage Log](technical/llm-usage.qmd)
+- [Progress Log](technical/progress-log.qmd)

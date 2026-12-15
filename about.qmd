@@ -1,0 +1,41 @@
+---
+title: "About Me"
+toc: false
+---
+
+## Background
+
+Mark Rappaport is a student at Georgetown University, pursuing a master’s degree in Data Science and Analytics. Mark is especially interested in sports, especially, baseball, basketball, and football, as well as politics, government, elections, and public transportion.
+
+## Education
+
+**Georgetown University (2026–2028)**
+
+M.S. in Data Science & Analytics
+
+**The George Washington University (2022–2026)**
+
+B.S. in Data Science & Political Science, summa cum laude
+
+## Professional Experience
+
+- Project Lead — USC Trojans Sports & Research Lab
+- Director of Analytics — GW Baseball
+- Strategy & Analytics Intern — E15 Group
+
+## Research Interests
+
+- Sports Analytics
+- Political & Electoral Analytics
+- Public Transportation Analytics
+- Statistical Modeling & Machine Learning
+
+## Academic Projects
+
+- [When Gerrymandering Backfires](index.qmd)
+
+## Connect
+
+- [Linkedln](https://www.linkedin.com/in/mark-rappaport/)
+- Email: mhr71@georgetown.edu
+
