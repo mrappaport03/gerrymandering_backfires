@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Mark Rappaport · Georgetown University · DSAN 5000">
+
+<title>When Gerrymandering Backfires</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">When Gerrymandering Backfires</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./report.html" aria-current="page"> 
+<span class="menu-text">Report</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-technical-details" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Technical Details</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-technical-details">    
+        <li>
+    <a class="dropdown-item" href="./technical-details.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/data-collection.html">
+ <span class="dropdown-text">Data Collection</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/data-cleaning.html">
+ <span class="dropdown-text">Data Cleaning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/eda-unsupervised.html">
+ <span class="dropdown-text">EDA &amp; Unsupervised Learning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/supervised-learning.html">
+ <span class="dropdown-text">Supervised Learning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/partisan-analysis.ipynb">
+ <span class="dropdown-text">Partisan Electoral Analysis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/llm-usage.html">
+ <span class="dropdown-text">LLM Usage Log</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./technical/progress-log.html">
+ <span class="dropdown-text">Progress Log</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About Me</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Report Contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#historical-and-political-context" id="toc-historical-and-political-context" class="nav-link active" data-scroll-target="#historical-and-political-context">Historical and Political Context</a></li>
+  <li><a href="#data-overview" id="toc-data-overview" class="nav-link" data-scroll-target="#data-overview">Data Overview</a></li>
+  <li><a href="#geography-and-characteristics-of-congressional-districts" id="toc-geography-and-characteristics-of-congressional-districts" class="nav-link" data-scroll-target="#geography-and-characteristics-of-congressional-districts">Geography and Characteristics of Congressional Districts</a></li>
+  <li><a href="#demographics-and-electoral-characteristics" id="toc-demographics-and-electoral-characteristics" class="nav-link" data-scroll-target="#demographics-and-electoral-characteristics">Demographics and Electoral Characteristics</a></li>
+  <li><a href="#identifying-congressional-district-profiles" id="toc-identifying-congressional-district-profiles" class="nav-link" data-scroll-target="#identifying-congressional-district-profiles">Identifying Congressional District Profiles:</a></li>
+  <li><a href="#modeling-electoral-competitiveness" id="toc-modeling-electoral-competitiveness" class="nav-link" data-scroll-target="#modeling-electoral-competitiveness">Modeling Electoral Competitiveness</a></li>
+  <li><a href="#partisan-representation-and-seatvote-gaps" id="toc-partisan-representation-and-seatvote-gaps" class="nav-link" data-scroll-target="#partisan-representation-and-seatvote-gaps">Partisan Representation and Seat–Vote Gaps</a></li>
+  <li><a href="#when-gerrymandering-backfires" id="toc-when-gerrymandering-backfires" class="nav-link" data-scroll-target="#when-gerrymandering-backfires">When Gerrymandering Backfires</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">When Gerrymandering Backfires</h1>
+<p class="subtitle lead">Evaluating Partisan Advantage and Electoral Vulnerability in U.S. Congressional Maps</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Mark Rappaport · Georgetown University · DSAN 5000 </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="historical-and-political-context" class="level2">
+<h2 class="anchored" data-anchor-id="historical-and-political-context">Historical and Political Context</h2>
+<p>Partisan gerrymandering dates back to the early 19th century, when Massachusetts intentionally redrew maps under Governor Elbridge Gerry. Gerrymandering gained momentum after the 2010 Republican “red wave” and the subsequent 2011-2012 redistricting cycle, as Republicans took control of state legislatures and governorships nationwide. They drew aggressive maps, including in swing states they controlled: Pennsylvania, Florida, Virginia, and Wisconsin.</p>
+<p>Following Democratic gains in state-level elections in 2018 and 2020, the balance of political power heading into the 2021 redistricting cycle began to shift. Democrats drew aggressive gerrymanders in Democratic-leaning states, including Illinois and Nevada, but were stymied by nonpartisan independent redistricting commissions that were established, often through ballot measures. At the same time, Republicans continued to draw aggressive maps in both red states and swing states where they maintained control.</p>
+<p>After Trump’s election to a second, non-consecutive term as President, the landscape shifted once again. Fearing backlash in the 2026 Midterms, President Trump asked Texas to redistrict again, stating, “We are entitled to five more seats.” What followed was a year-long gerrymandering war. After Texas gerrymandered its map to gain five additional seats, California and other states followed suit with varying success. Ultimately, gerrymandering and control of state governments have returned to the spotlight. They will be among the most interesting storylines to follow over the next few years, especially ahead of the 2030 midterms and the 2031 redistricting cycle.</p>
+</section>
+<section id="data-overview" class="level2">
+<h2 class="anchored" data-anchor-id="data-overview">Data Overview</h2>
+<section id="data-sources" class="level3">
+<h3 class="anchored" data-anchor-id="data-sources">Data Sources</h3>
+<p>The underlying data for this project comes from several sources.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Source</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Geographic</td>
+<td><a href="https://www2.census.gov/geo/tiger/TIGER2026/CD/">U.S. Census</a></td>
+<td>Congressional district boundaries</td>
+</tr>
+<tr class="even">
+<td>Demographic</td>
+<td><a href="https://davesredistricting.org/maps#home">Dave’s Redistricting App</a></td>
+<td>Population characteristics</td>
+</tr>
+<tr class="odd">
+<td>2020 Election</td>
+<td><a href="https://davesredistricting.org/maps#home">Dave’s Redistricting App</a>.</td>
+<td>Presidential election results</td>
+</tr>
+<tr class="even">
+<td>2024 Election</td>
+<td><a href="https://www.the-downballot.com/p/the-downballots-calculations-of-presidential">The Downballot</a></td>
+<td>Presidential election results</td>
+</tr>
+<tr class="odd">
+<td>2026 Election</td>
+<td><a href="https://polling-desk.com/">Polling Desk</a></td>
+<td>House election results</td>
+</tr>
+<tr class="even">
+<td>Socioeconomic</td>
+<td><a href="https://api.census.gov/data/2024/acs/acs5.html">U.S. Census Bureau – 2024 ACS API</a></td>
+<td>Median household income and educational attainment</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="dataset-composition" class="level3">
+<h3 class="anchored" data-anchor-id="dataset-composition">Dataset Composition</h3>
+<div class="stat-grid">
+<div class="stat-card">
+<p><span class="stat-number">429</span></p>
+<p>DISTRICTS</p>
+</div>
+<div class="stat-card">
+<p><span class="stat-number">44</span></p>
+<p>STATES</p>
+</div>
+<div class="stat-card">
+<p><span class="stat-number">3</span></p>
+<p>ELECTION YEARS</p>
+</div>
+</div>
+<p>Six states (AK, DE, ND, SD, VT, WY) with one congressional district were excluded from the analysis. These states do not gerrymander at the Congressional level and, if included, might have skewed the findings.</p>
+</section>
+<section id="key-variables" class="level3">
+<h3 class="anchored" data-anchor-id="key-variables">Key Variables</h3>
+<table class="caption-top table">
+<caption>Demographic Variables</caption>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 75%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>White_Pct</td>
+<td>Percentage of eligible voters who are White</td>
+</tr>
+<tr class="even">
+<td>Black_Pct</td>
+<td>Percentage of eligible voters who are Black</td>
+</tr>
+<tr class="odd">
+<td>Hispanic_Pct</td>
+<td>Percentage of eligible voters who are Hispanic</td>
+</tr>
+<tr class="even">
+<td>Asian_Pct</td>
+<td>Percentage of eligible voters who are Asian</td>
+</tr>
+<tr class="odd">
+<td>Median_Household_Income</td>
+<td>Median annual household income in the district (USD)</td>
+</tr>
+<tr class="even">
+<td>Bachelors_Perc</td>
+<td>Percentage of residents aged 25 and older with a bachelor’s degree</td>
+</tr>
+<tr class="odd">
+<td>Masters_Perc</td>
+<td>Percentage of residents aged 25 and older with a master’s degree</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>Geographic Variables</caption>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 75%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Land_Area_km2</td>
+<td>Land area measured in square kilometers</td>
+</tr>
+<tr class="even">
+<td>Perimeter_km</td>
+<td>Total distance around the edge of a district measured in kilometers</td>
+</tr>
+<tr class="odd">
+<td>Compactness_PP</td>
+<td>Polsby–Popper compactness score, measures the compactness of a district</td>
+</tr>
+<tr class="even">
+<td>Voter_Density</td>
+<td>Eligible voters in a district divided by land area</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>Electoral Variables</caption>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 75%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Margin_2020</td>
+<td>Republican minus Democratic vote share in the 2020 presidential election (%)</td>
+</tr>
+<tr class="even">
+<td>Margin_2024</td>
+<td>Republican minus Democratic vote share in the 2024 presidential election (%)</td>
+</tr>
+<tr class="odd">
+<td>Margin_2026</td>
+<td>Republican minus Democratic vote share in the 2026 congressional election (%)</td>
+</tr>
+<tr class="even">
+<td>Competitive_2024</td>
+<td>Whether the district had an electoral margin within ±7.5 percentage points in 2024</td>
+</tr>
+<tr class="odd">
+<td>Competitive_2026</td>
+<td>Whether the district had an electoral margin within ±7.5 percentage points in 2026</td>
+</tr>
+<tr class="even">
+<td>Swing_2026_2024</td>
+<td>Change in partisan electoral margin between 2024 and 2026 (%)</td>
+</tr>
+<tr class="odd">
+<td>Trend_2026_2024</td>
+<td>Direction of partisan electoral shift between 2024 and 2026. (%)</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="geography-and-characteristics-of-congressional-districts" class="level2">
+<h2 class="anchored" data-anchor-id="geography-and-characteristics-of-congressional-districts">Geography and Characteristics of Congressional Districts</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/district_compactness.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Geographic compactness of each congressional district, measured using the Polsby–Popper score.</figcaption>
+</figure>
+</div>
+<p>Congressional district compactness varies considerably. Several districts in the Mountain West and Great Plains exhibit relatively high compactness scores, while less compact districts are visible throughout the country, especially in urban areas and cities. Districts with low compactness scores are also very visible in states that were intentionally gerrymandered, such as California, Texas, and Illinois.</p>
+<p>However, geography alone is not necessarily indicative of gerrymandering. Geographic boundaries, population distribution, and state borders can also influence the shape of congressional districts, though compactness clearly can be associated with intentional partisan gerrymandering. <br></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/district_voter_density.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Geographic voter density of each congressional district.</figcaption>
+</figure>
+</div>
+<p>As expected, high-density districts are concentrated in large cities, such as New York, Los Angeles, Chicago, and Atlanta. Because each district has roughly equal total populations within each state, the smallest districts tend to be the densest and often represent cities and metropolitan areas.</p>
+<p>High-density areas are also often Democratic strongholds, as Democratic voters tend to live in cities and suburbs. Thus, when drawing an aggressive gerrymander, Democrats generally try to maximize the influence of small districts and urban areas. In contrast, Republicans try to minimize the influence of those districts by packing them as closely as possible to maximize Republican-leaning areas.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/compactness_comp.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Compactness of each district by electoral competitiveness in the 2024 Presidential Election.</figcaption>
+</figure>
+</div>
+<p>The boxplot shows that a district’s compactness does not strongly affect whether the district is competitive. The distributions of compactness scores for competitive and noncompetitive districts overlap considerably, with little separation between the two groups. The correlation coefficient between compactness and competitiveness is also -0.01, suggesting essentially no correlation between the two variables.</p>
+</section>
+<section id="demographics-and-electoral-characteristics" class="level2">
+<h2 class="anchored" data-anchor-id="demographics-and-electoral-characteristics">Demographics and Electoral Characteristics</h2>
+<section id="racial-and-ethnic-composition" class="level3">
+<h3 class="anchored" data-anchor-id="racial-and-ethnic-composition">Racial and Ethnic Composition</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/demo_comp.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Demographic Composition of each congressional district, 2020.</figcaption>
+</figure>
+</div>
+<p>The demographic composition of congressional districts varies considerably across the United States. While the median congressional district has a Black population share of approximately 9%, only 12 of the 429 congressional districts analyzed (2.8%) have a majority-Black population. Given that Black Americans account for 15.2% of the U.S. population, according to the U.S. Census Bureau, the relatively small number of majority-Black congressional districts raises questions about demographic representation. This pattern may be influenced by residential settlement patterns, geographic population distribution, and congressional redistricting decisions, particularly in the Deep South, although further analysis would be necessary to determine the extent to which redistricting contributes to this disparity.</p>
+<p>Similar patterns are observed among Hispanic and Asian populations, which constitute a majority in only 8.9% and 0.5% of congressional districts, respectively, despite accounting for approximately 20% and 7% of the U.S. population, respectively. In contrast, White populations constitute a majority in 72.7% of congressional districts, with a median district-level population share of 64.5%. These disparities highlight the uneven geographic distribution of racial and ethnic groups and raise broader questions about demographic representation and electoral influence.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/black_pct.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Black Population Share of each congressional district, 2020.</figcaption>
+</figure>
+</div>
+<p>The black population share of U.S. districts is heavily concentrated for a few distinct reasons, rather than evenly distributed. Black voters are concentrated most in districts throughout the Deep South, as well as in Midwest and Mid-Atlantic cities, including New York, Chicago, and Washington, D.C.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/hispanic_pct.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Hispanic Population Share of each congressional district, 2020.</figcaption>
+</figure>
+</div>
+<p>The Hispanic population is also heavily concentrated in distinct areas, but is more spread out than black voters. Hispanic voters are concentrated in districts along the U.S.-Mexico border, including the Rio Grande Valley as well as South Florida. Hispanic voters are also concentrated throughout districts in California, as well as in both Chicago and New York City.</p>
+</section>
+<section id="hispanic-partisan-shifts-2020-2026" class="level3">
+<h3 class="anchored" data-anchor-id="hispanic-partisan-shifts-2020-2026">Hispanic Partisan Shifts (2020-2026)</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/hisp_shift_2024.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>District level partisan shifts by Hispanic population share, 2020–2024.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/hisp_shift_2026.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Partisan shifts by Hispanic population share, 2024–2026.</figcaption>
+</figure>
+</div>
+<p>A major story of the 2024 Presidential Election was the considerable shift seen among Hispanic voters, a core part of the Democratic base. In 2024, as shown in the first plot, districts with larger Hispanic populations experienced substantial shifts toward the Republican Party. The trendline is also relatively linear: the larger the Hispanic share of a district, the more the district shifted toward Republicans and away from Democrats.</p>
+<p>However, 2026 saw a clear reversal, as districts with larger Hispanic populations shifted substantially toward Democratic congressional candidates. Here, the larger the share of the Hispanic population in a district, the more the district shifted away from the Republican candidate and toward the Democrats.</p>
+</section>
+</section>
+<section id="identifying-congressional-district-profiles" class="level2">
+<h2 class="anchored" data-anchor-id="identifying-congressional-district-profiles">Identifying Congressional District Profiles:</h2>
+<section id="principal-component-analysis-pca" class="level3">
+<h3 class="anchored" data-anchor-id="principal-component-analysis-pca">Principal Component Analysis (PCA)</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/pca.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>PCA projection of Congressional Districts, defined by the first two principal components.</figcaption>
+</figure>
+</div>
+<p>Principal Component Analysis (PCA) identified the underlying dimensions of variation in the geographic, demographic, and electoral characteristics of congressional districts. The first two principal components explain approximately 67% of the total variance, with PC1 accounting for 53% and PC2 accounting for 14%. 80% of the variance was explained by four components, 90% by five components, and 95% by six components.</p>
+<p>The visualization shows a clear separation between Democratic- and Republican-leaning districts along PC1, with Democratic-leaning districts generally concentrated on the left, Republican-leaning districts on the right, and more competitive districts concentrated toward the center. While this separation is partly expected given the inclusion of electoral margins in the PCA, it shows how partisan characteristics contribute largely to variation among congressional districts.</p>
+</section>
+<section id="congressional-district-clustering" class="level3">
+<h3 class="anchored" data-anchor-id="congressional-district-clustering">Congressional District Clustering</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/k_means.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Geographic clustering of congressional districts (K = 4) by voter density and Polsby–Popper compactness, with selected districts labeled.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/k_means_map.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Geographic distribution of congressional district clusters (K = 4) across the United States, based on voter density and Polsby–Popper compactness.</figcaption>
+</figure>
+</div>
+<p>K-means clustering was used to identify groups of congressional districts with similar geographic characteristics. The four-cluster model was chosen because it provided a more detailed classification, distinguishing districts by both voter density and geographic compactness.</p>
+<p>Across U.S. congressional districts, Cluster 0 is characterized by relatively compact, lower-density districts, whereas Cluster 1 primarily consists of compact, high-density urban districts. Cluster 2 is concentrated in densely populated metropolitan areas with less geographically compact districts. Finally, Cluster 3 consists primarily of geographically larger, sparsely populated districts with relatively low compactness. These clusters demonstrate how congressional districts can be distinguished by their geographic characteristics, providing a foundation for examining differences in electoral competitiveness across district profiles.</p>
+</section>
+</section>
+<section id="modeling-electoral-competitiveness" class="level2">
+<h2 class="anchored" data-anchor-id="modeling-electoral-competitiveness">Modeling Electoral Competitiveness</h2>
+<section id="methodology" class="level3">
+<h3 class="anchored" data-anchor-id="methodology">Methodology</h3>
+<p>Six predictive models were developed using the absolute electoral margin in the 2026 midterm elections as the target variable. The predictive variables were divided into three categories: geographic, demographic, and historical electoral characteristics.</p>
+<p>For geography, only compactness and voter density were considered as predictors, as other geographic variables were either statistically insignificant or less relevant. For demographics, the Black, Hispanic, and Asian population shares of each district were considered, alongside socioeconomic characteristics such as median household income and educational attainment. Minority and White population shares were excluded to reduce multicollinearity and redundancy among demographic predictors. For historical election results, only the absolute electoral margins in 2020 and 2024 were considered, capturing historical levels of electoral competitiveness without explicitly accounting for partisan direction.</p>
+</section>
+<section id="model-evaluation-and-key-findings" class="level3">
+<h3 class="anchored" data-anchor-id="model-evaluation-and-key-findings">Model Evaluation and Key Findings</h3>
+<table class="caption-top table">
+<caption>Comparison of Regression Model Performance</caption>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th style="text-align: right;">Observations</th>
+<th style="text-align: right;">R²</th>
+<th style="text-align: right;">Adjusted R²</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Geography Only</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.190</td>
+<td style="text-align: right;">0.186</td>
+</tr>
+<tr class="even">
+<td>Demographics Only</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.357</td>
+<td style="text-align: right;">0.350</td>
+</tr>
+<tr class="odd">
+<td>Historical Results Only</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.785</td>
+<td style="text-align: right;">0.784</td>
+</tr>
+<tr class="even">
+<td>Historical + Demographics</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.822</td>
+<td style="text-align: right;">0.819</td>
+</tr>
+<tr class="odd">
+<td>All Predictors</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;"><strong>0.827</strong></td>
+<td style="text-align: right;"><strong>0.823</strong></td>
+</tr>
+<tr class="even">
+<td>All Predictors (Log Voter Density)</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.823</td>
+<td style="text-align: right;">0.819</td>
+</tr>
+</tbody>
+</table>
+<p>The first three models used predictors from a single category, allowing an independent assessment of the explanatory power of geographic, demographic, and historical electoral characteristics. The remaining three models combined different categories of predictors to evaluate whether incorporating additional variables improved model performance.</p>
+<p>The first three models found that geography and demographics have little predictive power, whereas historical election results have significant predictive power (<span class="math inline">\(R^2\)</span>: 0.785). When demographics were added to the historical model, its performance increased modestly (<span class="math inline">\(R^2\)</span>: 0.822). With all variables considered, the model achieved an <span class="math inline">\(R^2\)</span> of 0.827, and an <span class="math inline">\(R^2\)</span> of 0.823 with log-transformed predictors.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/actual_pred.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Actual versus predicted absolute electoral margins in the 2026 midterm elections. The dashed line represents perfect agreement between observed and predicted values.</figcaption>
+</figure>
+</div>
+<p>The model demonstrates a strong relationship between actual and predicted absolute electoral margins, with most observations falling along the diagonal reference line. The model performed well overall, but struggled more in closer districts. The model may also have struggled due to the significant electoral shifts between 2024 and 2026, which were not captured by the historical predictors. Between 2024 and 2026, the national electoral margin shifted approximately 16 percentage points toward the Democratic Party, substantially altering the competitiveness of congressional districts. These shifts highlight the limitations of relying on historical electoral margins to predict competitiveness in a changing political environment.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/confus.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Confusion matrix for the logistic regression model predicting congressional district competitiveness in the 2026 midterm elections.</figcaption>
+</figure>
+</div>
+<p>The model performed well overall, correctly classifying 73 of the 86 congressional districts in the test set (84.9%). However, it was considerably more effective at identifying noncompetitive districts (90.9%) than competitive districts (65.0%). The model failed to identify seven competitive districts and incorrectly classified six noncompetitive districts as competitive.</p>
+</section>
+</section>
+<section id="partisan-representation-and-seatvote-gaps" class="level2">
+<h2 class="anchored" data-anchor-id="partisan-representation-and-seatvote-gaps">Partisan Representation and Seat–Vote Gaps</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/partisan_1.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Changes in state-level partisan representation advantages between the 2024 presidential and 2026 House elections.</figcaption>
+</figure>
+</div>
+<p>Georgia, Florida, and Texas, all states with Republican gerrymanders, retained their Republican partisan advantage despite the substantial popular vote margin shifts, including at the state level. However, as seen above, partisan representation advantages declined or even reversed in most Republican-leaning states.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/partisan_2024.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>Largest partisan representation gaps in 2024, comparing Republican districts carried with the proportional representation benchmark.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/partisan_2026.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>Largest partisan representation gaps in 2026, comparing Republican congressional seats won with the proportional representation benchmark.</figcaption>
+</figure>
+</div>
+<p>The changes between 2024 and 2026 demonstrate that partisan representation advantages are not necessarily permanent and can be sensitive to shifts in the electoral environment, even over a short period. While some states maintained substantial partisan advantages despite changing electoral conditions, others experienced significant reversals. North Carolina is of particular interest, having experienced a substantial reversal in partisan representation, shifting from approximately 3.8 additional Republican districts relative to the proportional benchmark in 2024 to 2.9 fewer Republican seats in 2026. This suggests that a congressional map designed to secure a substantial Republican majority ultimately backfired under changing electoral conditions.</p>
+</section>
+<section id="when-gerrymandering-backfires" class="level2">
+<h2 class="anchored" data-anchor-id="when-gerrymandering-backfires">When Gerrymandering Backfires</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/dist_level.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>District-level partisan shifts between the 2024 presidential and 2026 House elections in North Carolina and Florida.</figcaption>
+</figure>
+</div>
+<p>The distribution of Republican vote shares across congressional districts illustrates the extent of electoral asymmetry in Georgia, Florida, Texas, and North Carolina. In all states, the median exceeds the mean, reflecting a distribution in which Democratic voters are successfully concentrated in a relatively small number of districts. Thus, in 2024, all four maps were very efficient. This pattern was particularly pronounced in Georgia, where Republicans carried nine of 14 congressional districts despite having a mean district-level vote share of just 49.8%. Similarly, in North Carolina, Republicans carried 11 of 14 districts with a mean district-level vote share of 50.9%.</p>
+<p>However, North Carolina’s Republican-leaning districts were concentrated within a relatively narrow range of vote shares and were particularly vulnerable to a substantial electoral shift toward Democrats.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/electoral_breaking_points.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>Simulated electoral breaking points in Florida, Georgia, Texas, and North Carolina, illustrating the partisan swing required to reverse congressional delegation majorities.</figcaption>
+</figure>
+</div>
+<p>The figure above shows the electoral breaking points at which the gerrymander’s partisan advantage would backfire. Of the four maps, North Carolina is the only one where the gerrymander already broke. However, if the shift were universally 2.4 percentage points toward the Republicans, the map would have held. In an environment where Democrats won the national popular vote by 10 points and 11 points in North Carolina, the Republican gerrymander would have held, and Republicans would have won 10 out of 14 seats, seven more than the three seats they won in November.</p>
+<p>Florida’s gerrymander was relatively close to breaking. If Florida’s popular vote had shifted about 1.5 percentage points, Republicans would have won 15 seats, five fewer than the 20 they won in November. An overall shift of 4.2 points to the Democrats would have broken the gerrymander altogether, with the Democrats winning the majority of seats. Texas’s map was also 4.2 points from breaking, and most remarkable of all, it would have taken the Democrats winning Georgia’s popular vote by nearly 20 points for the party to win the majority of seats, showcasing the durability of its gerrymander. Despite North Carolina and Georgia both being closely divided swing states, Georgia’s gerrymander is much more stable, likely because it gives Democrats five safe seats compared to North Carolina’s three, leaving Republicans more room to lose in Georgia.</p>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>The project found that partisan advantages embedded in congressional maps can be highly sensitive to changes in the national electoral environment, particularly when a party’s advantage relies on maintaining narrow margins across multiple districts. For example, overlooked decisions that are seen as inconsequential can actually have a significant impact, such as the decision to draw three or four safe seats, as was the case for the Republicans in North Carolina. In the end, their decision to draw three seats likely contributed to the gerrymander failing. If North Carolina had followed Georgia’s lead, drawing five safe Democratic districts, it might have been more resilient to the electoral shifts observed in 2026.</p>
+<p>Ultimately, partisan advantages are fragile, and an advantage today might look very different a few years from now. Demographic changes also play a role, as shifts in residential patterns and population composition can alter the partisan makeup of congressional districts, transforming previously safe seats into competitive ones. For example, Georgia’s 6th and 7th congressional districts, once considered safe Republican seats as late as 2016, had both flipped to the Democrats by 2020, partly reflecting the growth and increasing racial diversity of Atlanta’s suburbs, including the expansion of the Black population (<a href="https://www.brennancenter.org/our-work/research-reports/georgia-redistricting-and-congressional-districts">Brennan Center for Justice, 2021</a>). Further, shifts in demographic groups are hard to predict, such as the Hispanic shift toward Republicans in 2024 and then back toward Democrats in 2026. Thus, congressional maps should be considered under multiple scenarios over the following decade, rather than based only on the last or next election.</p>
+<p>The study also has several limitations worth noting. First, it compares presidential election results against midterm elections, which are not directly equivalent and differ significantly in turnout and who votes. For example, it is very possible that in 2028, many of the significant shifts toward the Democrats will move back toward the Republicans. Another important limitation is that the study does not account for candidate-specific factors, such as incumbency, campaign spending, candidate quality, and local political issues. The simulations also assume uniform partisan swings across districts, whereas actual electoral shifts vary geographically. Future research could compare more elections, include examples beyond the 2020s, and consider other factors such as incumbency and external regional events.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
