@@ -29,6 +29,7 @@ The underlying data for this project comes from several sources.
 | 2020 Election | [Dave's Redistricting App](https://davesredistricting.org/maps#home). | Presidential election results |
 | 2024 Election | [The Downballot](https://www.the-downballot.com/p/the-downballots-calculations-of-presidential) | Presidential election results |
 | 2026 Election | [Polling Desk](https://polling-desk.com/) | House election results |
+| Socioeconomic | [U.S. Census Bureau – 2024 ACS API](https://api.census.gov/data/2024/acs/acs5.html) | Median household income and educational attainment |
 
 ### Dataset Composition
 
@@ -64,6 +65,9 @@ Six states (AK, DE, ND, SD, VT, WY) with one congressional district were exclude
 | Black_Pct | Percentage of eligible voters who are Black |
 | Hispanic_Pct | Percentage of eligible voters who are Hispanic |
 | Asian_Pct | Percentage of eligible voters who are Asian |
+| Median_Household_Income | Median annual household income in the district (USD) |
+| Bachelors_Perc | Percentage of residents aged 25 and older with a bachelor's degree |
+| Masters_Perc | Percentage of residents aged 25 and older with a master's degree |
 
 : Demographic Variables {tbl-colwidths="[25,75]"}
 
@@ -108,7 +112,7 @@ The boxplot shows that a district's compactness does not strongly affect whether
 
 ## Demographics and Electoral Characteristics
 
-### Demographic Composition
+### Racial and Ethnic Composition
 
 ![Demographic Composition of each congressional district, 2020.](images/demo_comp.png){width=75% fig-align="center"}
 
@@ -133,6 +137,8 @@ The Hispanic population is also heavily concentrated in distinct areas, but is m
 A major story of the 2024 Presidential Election was the considerable shift seen among Hispanic voters, a core part of the Democratic base. In 2024, as shown in the first plot, districts with larger Hispanic populations experienced substantial shifts toward the Republican Party. The trendline is also relatively linear: the larger the Hispanic share of a district, the more the district shifted toward Republicans and away from Democrats.
 
 However, 2026 saw a clear reversal, as districts with larger Hispanic populations shifted substantially toward Democratic congressional candidates. Here, the larger the share of the Hispanic population in a district, the more the district shifted away from the Republican candidate and toward the Democrats.
+
+
 
 ## Identifying Congressional District Profiles:
 
@@ -160,24 +166,24 @@ Across U.S. congressional districts, Cluster 0 is characterized by relatively co
 
 Six predictive models were developed using the absolute electoral margin in the 2026 midterm elections as the target variable. The predictive variables were divided into three categories: geographic, demographic, and historical electoral characteristics.
 
-For geography, only compactness and voter density were considered as predictors, as other geographic variables were either statistically insignificant or less relevant. For demographics, the Black, Hispanic, and Asian population shares of each district were considered, while minority and White population shares were excluded to reduce multicollinearity and redundancy among demographic predictors. For historical election results, only the absolute electoral margins in 2020 and 2024 were considered, capturing historical levels of electoral competitiveness without explicitly accounting for partisan direction.
+For geography, only compactness and voter density were considered as predictors, as other geographic variables were either statistically insignificant or less relevant. For demographics, the Black, Hispanic, and Asian population shares of each district were considered, alongside socioeconomic characteristics such as median household income and educational attainment. Minority and White population shares were excluded to reduce multicollinearity and redundancy among demographic predictors. For historical election results, only the absolute electoral margins in 2020 and 2024 were considered, capturing historical levels of electoral competitiveness without explicitly accounting for partisan direction.
 
 ### Model Evaluation and Key Findings
 
 | Model | Observations | R² | Adjusted R² |
 |---|---:|---:|---:|
-| Geography | 429 | 0.190 | 0.186 |
-| Demographics | 429 | 0.324 | 0.319 |
-| Historical | 429 | 0.785 | 0.784 |
-| Historical + Demographics | 429 | 0.806 | 0.803 |
-| All | 429 | 0.807 | 0.804 |
-| **With Log** | **429** | **0.813** | **0.810** |
+| Geography Only | 429 | 0.190 | 0.186 |
+| Demographics Only | 429 | 0.357 | 0.350 |
+| Historical Results Only | 429 | 0.785 | 0.784 |
+| Historical + Demographics | 429 | 0.822 | 0.819 |
+| All Predictors | 429 | **0.827** | **0.823** |
+| All Predictors (Log Voter Density) | 429 | 0.823 | 0.819 |
 
-: Comparison of Predictive Model Performance
+: Comparison of Regression Model Performance
 
 The first three models used predictors from a single category, allowing an independent assessment of the explanatory power of geographic, demographic, and historical electoral characteristics. The remaining three models combined different categories of predictors to evaluate whether incorporating additional variables improved model performance.
 
-The first three models found that geography and demographics have little predictive power, whereas historical election results have significant predictive power ($R^2$: 0.785). When demographics were added to the historical model, its performance increased modestly ($R^2$: 0.806). With all variables considered, the model achieved an $R^2$ of 0.807, and an $R^2$ of 0.813 with log-transformed predictors.
+The first three models found that geography and demographics have little predictive power, whereas historical election results have significant predictive power ($R^2$: 0.785). When demographics were added to the historical model, its performance increased modestly ($R^2$: 0.822). With all variables considered, the model achieved an $R^2$ of 0.827, and an $R^2$ of 0.823 with log-transformed predictors.
 
 ![Actual versus predicted absolute electoral margins in the 2026 midterm elections. The dashed line represents perfect agreement between observed and predicted values.](images/actual_pred.png){width=75% fig-align="center"}
 

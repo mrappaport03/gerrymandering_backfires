@@ -94,3 +94,8 @@ figcaption {
 .report-page .subtitle {
   color: #64748B;
 }
+
+#quarto-margin-sidebar,
+#quarto-sidebar {
+    background-color: transparent !important;
+}

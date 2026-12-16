@@ -1,0 +1,36 @@
+---
+title: "LLM Usage Log"
+toc: true
+---
+
+## LLM Used
+
+- ChatGPT (OpenAI)
+
+## Areas of Assistance
+
+### Project Development
+- Brainstorming research questions and potential analytical approaches.
+- Refining the project scope and organization, especially after I had to go in a different direction than the original plan.
+
+### Programming and Debugging
+- Assistance with Python syntax and debugging.
+- Assistance with developing and modifying analytical code.
+- Explanation of statistical methods and interpretation of outputs.
+
+### Data Visualization
+- Assistance with plot formatting, labels, legends, and layouts.
+- Suggestions for communicating analytical findings visually and improving visualizations.
+
+### Statistical Analysis
+- Discussion of PCA, clustering, regression, and classification.
+- Assistance with developing partisan representation metrics
+  and electoral swing simulations.
+
+### Report Development
+- Feedback on report organization and presentation.
+- Assistance with revising, and proofreading text for publication.
+- Identification of potential inconsistencies and limitations.
+
+### Website Development
+- Assistance with Quarto configuration, CSS, and navigation issues.
