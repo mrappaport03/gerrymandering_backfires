@@ -6,15 +6,16 @@ toc: true
 toc-location: right
 toc-depth: 2
 toc-title: "Report Contents"
+bibliography: references.bib
 ---
 
 ## Historical and Political Context
 
-Partisan gerrymandering dates back to the early 19th century, when Massachusetts intentionally redrew maps under Governor Elbridge Gerry. Gerrymandering gained momentum after the 2010 Republican "red wave" and the subsequent 2011-2012 redistricting cycle, as Republicans took control of state legislatures and governorships nationwide. They drew aggressive maps, including in swing states they controlled: Pennsylvania, Florida, Virginia, and Wisconsin.
+Partisan gerrymandering dates back to the early 19th century, when Massachusetts intentionally redrew state legislative districts under Governor Elbridge Gerry in 1812 [@dimunation2024]. Gerrymandering gained momentum after the 2010 Republican "red wave" and the subsequent 2011-2012 redistricting cycle, as Republicans took control of state legislatures and governorships nationwide[@balz2010]. They drew aggressive maps, including in swing states they controlled: Pennsylvania, Florida, Virginia, and Wisconsin.
 
-Following Democratic gains in state-level elections in 2018 and 2020, the balance of political power heading into the 2021 redistricting cycle began to shift. Democrats drew aggressive gerrymanders in Democratic-leaning states, including Illinois and Nevada, but were stymied by nonpartisan independent redistricting commissions that were established, often through ballot measures. At the same time, Republicans continued to draw aggressive maps in both red states and swing states where they maintained control.
+Following Democratic gains in state-level elections in 2018 and 2020, the balance of political power heading into the 2021 redistricting cycle began to shift[@maness2020]. Democrats drew aggressive gerrymanders in Democratic-leaning states, including Illinois and Nevada, but were stymied by nonpartisan independent redistricting commissions that were established, often through ballot measures. At the same time, Republicans continued to draw aggressive maps in both red states and swing states where they maintained control.
 
-After Trump's election to a second, non-consecutive term as President, the landscape shifted once again. Fearing backlash in the 2026 Midterms, President Trump asked Texas to redistrict again, stating, "We are entitled to five more seats." What followed was a year-long gerrymandering war. After Texas gerrymandered its map to gain five additional seats, California and other states followed suit with varying success. Ultimately, gerrymandering and control of state governments have returned to the spotlight. They will be among the most interesting storylines to follow over the next few years, especially ahead of the 2030 midterms and the  2031 redistricting cycle. 
+After Trump's election to a second, non-consecutive term as President, the landscape shifted once again. Fearing backlash in the 2026 Midterms, President Trump asked Texas to redistrict again, stating, "We are entitled to five more seats" [@lotz2025]. What followed was a year-long gerrymandering war. After Texas gerrymandered its map to gain five additional seats, California and other states followed suit with varying success. Ultimately, gerrymandering and control of state governments have returned to the spotlight. They will be among the most interesting storylines to follow over the next few years, especially ahead of the 2030 midterms and the  2031 redistricting cycle. 
 
 ## Data Overview
 
@@ -65,20 +66,20 @@ Six states (AK, DE, ND, SD, VT, WY) with one congressional district were exclude
 | Black_Pct | Percentage of eligible voters who are Black |
 | Hispanic_Pct | Percentage of eligible voters who are Hispanic |
 | Asian_Pct | Percentage of eligible voters who are Asian |
-| Median_Household_Income | Median annual household income in the district (USD) |
+| Median_HH_Income | Median annual household income in the district (USD) |
 | Bachelors_Perc | Percentage of residents aged 25 and older with a bachelor's degree |
 | Masters_Perc | Percentage of residents aged 25 and older with a master's degree |
 
-: Demographic Variables {tbl-colwidths="[25,75]"}
+: Demographic Variables {tbl-colwidths="[30,70]"}
 
 | Variable | Description |
 |---|---|
 | Land_Area_km2 | Land area measured in square kilometers |
 | Perimeter_km | Total distance around the edge of a district measured in kilometers |
-| Compactness_PP | Polsby–Popper compactness score, measures the compactness of a district |
+| Compactness_PP | Polsby–Popper score measuring the geographic compactness of a district [@polsby1991] |
 | Voter_Density | Eligible voters in a district divided by land area |
 
-: Geographic Variables {tbl-colwidths="[25,75]"}
+: Geographic Variables {tbl-colwidths="[30,70]"}
 
 | Variable | Description |
 |---|---|
@@ -89,20 +90,20 @@ Six states (AK, DE, ND, SD, VT, WY) with one congressional district were exclude
 | Competitive_2026 | Whether the district had an electoral margin within ±7.5 percentage points in 2026 |
 | Swing_2026_2024 | Change in partisan electoral margin between 2024 and 2026 (%) |
 | Trend_2026_2024 | Direction of partisan electoral shift between 2024 and 2026. (%) |
-: Electoral Variables {tbl-colwidths="[25,75]"}
+: Electoral Variables {tbl-colwidths="[30,70]"}
 
 ## Geography and Characteristics of Congressional Districts
 
 ![Geographic compactness of each congressional district, measured using the Polsby–Popper score.](images/district_compactness.png){width=85% fig-align="center"}
 
-Congressional district compactness varies considerably. Several districts in the Mountain West and Great Plains exhibit relatively high compactness scores, while less compact districts are visible throughout the country, especially in urban areas and cities. Districts with low compactness scores are also very visible in states that were intentionally gerrymandered, such as California, Texas, and Illinois.
+Congressional district compactness varies considerably. Several districts in the Mountain West and Great Plains show relatively high compactness scores, while less compact districts appear throughout the country, especially in urban areas. Districts with low compactness scores are also very visible in states that were intentionally gerrymandered, such as California, Texas, and Illinois.
 
-However, geography alone is not necessarily indicative of gerrymandering. Geographic boundaries, population distribution, and state borders can also influence the shape of congressional districts, though compactness clearly can be associated with intentional partisan gerrymandering.
+However, geography alone does not necessarily indicate gerrymandering. Geographic boundaries, population distribution, and state borders can also influence the shape of congressional districts, though compactness clearly can be associated with intentional partisan gerrymandering. Compactness also does not suggest that a state's map is fair or proportional. For example, Florida's congressional maps exhibit high Polsby–Popper compactness scores, but they were intentionally gerrymandered during the 2025-26 gerrymandering wars [@huang2026].
 <br>
 
 ![Geographic voter density of each congressional district.](images/district_voter_density.png){width=85% fig-align="center"}
 
-As expected, high-density districts are concentrated in large cities, such as New York, Los Angeles, Chicago, and Atlanta. Because each district has roughly equal total populations within each state, the smallest districts tend to be the densest and often represent cities and metropolitan areas.
+As expected, high-density districts are concentrated in large cities, such as New York, Los Angeles, Chicago, and Atlanta. Because each district has roughly equal total population within each state, the smallest districts tend to be the densest and often represent cities and metropolitan areas.
 
 High-density areas are also often Democratic strongholds, as Democratic voters tend to live in cities and suburbs. Thus, when drawing an aggressive gerrymander, Democrats generally try to maximize the influence of small districts and urban areas. In contrast, Republicans try to minimize the influence of those districts by packing them as closely as possible to maximize Republican-leaning areas.
 
@@ -112,13 +113,21 @@ The boxplot shows that a district's compactness does not strongly affect whether
 
 ## Demographics and Electoral Characteristics
 
+### Educational Attainment and Household Income
+
+![Median household income by congressional district.](images/income.png){width=75% fig-align="center"}
+
+![Educational attainment: Bachelor's degree by congressional district.](images/bachelors.png){width=75% fig-align="center"}
+
+The highest median household incomes and educational attainment are concentrated in or near large cities, such as New York, Chicago, Los Angeles, and San Francisco, as well as in heavily suburban districts. Many areas traditionally considered Democratic strongholds have relatively high median household incomes and residents with bachelor's degrees. However, income and educational attainment both vary considerably across districts within the same metropolitan area, with some districts exhibiting substantially higher median household incomes than neighboring districts. Although educational attainment and median household income do not align perfectly, the two variables generally exhibit similar geographic patterns.
+
 ### Racial and Ethnic Composition
 
 ![Demographic Composition of each congressional district, 2020.](images/demo_comp.png){width=75% fig-align="center"}
 
-The demographic composition of congressional districts varies considerably across the United States. While the median congressional district has a Black population share of approximately 9%, only 12 of the 429 congressional districts analyzed (2.8%) have a majority-Black population. Given that Black Americans account for 15.2% of the U.S. population, according to the U.S. Census Bureau, the relatively small number of majority-Black congressional districts raises questions about demographic representation. This pattern may be influenced by residential settlement patterns, geographic population distribution, and congressional redistricting decisions, particularly in the Deep South, although further analysis would be necessary to determine the extent to which redistricting contributes to this disparity.
+The demographic composition of congressional districts varies considerably across the United States. While the median congressional district has a Black population share of approximately 9%, only 12 of the 429 congressional districts analyzed (2.8%) have a majority-Black population. Given that Black Americans account for 14.4% of the U.S. population [@martinez2025], the relatively small number of majority-Black congressional districts raises questions about demographic representation. This pattern may be influenced by residential settlement patterns, geographic population distribution, and congressional redistricting decisions, particularly in the Deep South, although further analysis would be necessary to determine the extent to which redistricting contributes to this disparity.
 
-Similar patterns are observed among Hispanic and Asian populations, which constitute a majority in only 8.9% and 0.5% of congressional districts, respectively, despite accounting for approximately 20% and 7% of the U.S. population, respectively. In contrast, White populations constitute a majority in 72.7% of congressional districts, with a median district-level population share of 64.5%. These disparities highlight the uneven geographic distribution of racial and ethnic groups and raise broader questions about demographic representation and electoral influence.
+Similar patterns appear among Hispanic and Asian populations, which constitute a majority in only 8.9% and 0.5% of congressional districts, respectively, despite accounting for approximately 20% and 7% of the U.S. population. In contrast, White populations make up a majority in 72.7% of congressional districts, with a median district-level share of 64.5%. These disparities highlight the uneven geographic distribution of racial and ethnic groups and raise broader questions about demographic representation and electoral influence.
 
 ![Black Population Share of each congressional district, 2020.](images/black_pct.png){width=75% fig-align="center"}
 
@@ -134,11 +143,9 @@ The Hispanic population is also heavily concentrated in distinct areas, but is m
 
 ![Partisan shifts by Hispanic population share, 2024–2026.](images/hisp_shift_2026.png){width=75% fig-align="center"}
 
-A major story of the 2024 Presidential Election was the considerable shift seen among Hispanic voters, a core part of the Democratic base. In 2024, as shown in the first plot, districts with larger Hispanic populations experienced substantial shifts toward the Republican Party. The trendline is also relatively linear: the larger the Hispanic share of a district, the more the district shifted toward Republicans and away from Democrats.
+A major story of the 2024 Presidential Election was the considerable shift seen among Hispanic voters, a core part of the Democratic base [@hartig2025]. In 2024, as shown in the first plot, districts with larger Hispanic populations shifted substantially toward the Republican Party. The trendline is also relatively linear: the larger a district's Hispanic share, the more it shifted toward Republicans and away from Democrats.
 
-However, 2026 saw a clear reversal, as districts with larger Hispanic populations shifted substantially toward Democratic congressional candidates. Here, the larger the share of the Hispanic population in a district, the more the district shifted away from the Republican candidate and toward the Democrats.
-
-
+However, 2026 saw a clear reversal, as districts with larger Hispanic populations shifted substantially toward Democratic congressional candidates. Here, the larger the Hispanic share in a district, the more the district shifted away from the Republican candidate and toward the Democrats.
 
 ## Identifying Congressional District Profiles:
 
@@ -187,14 +194,13 @@ The first three models found that geography and demographics have little predict
 
 ![Actual versus predicted absolute electoral margins in the 2026 midterm elections. The dashed line represents perfect agreement between observed and predicted values.](images/actual_pred.png){width=75% fig-align="center"}
 
-The model demonstrates a strong relationship between actual and predicted absolute electoral margins, with most observations falling along the diagonal reference line. The model performed well overall, but struggled more in closer districts. The model may also have struggled due to the significant electoral shifts between 2024 and 2026, which were not captured by the historical predictors. Between 2024 and 2026, the national electoral margin shifted approximately 16 percentage points toward the Democratic Party, substantially altering the competitiveness of congressional districts. These shifts highlight the limitations of relying on historical electoral margins to predict competitiveness in a changing political environment.
+The model demonstrates a strong relationship between actual and predicted absolute electoral margins, with most observations falling along the diagonal reference line. Overall, the model performed well, but struggled more in closer districts. The model may also have struggled because significant electoral shifts between 2024 and 2026 were not captured by the historical predictors. Between 2024 and 2026, the national electoral margin shifted approximately 16 percentage points toward the Democratic Party, substantially altering the competitiveness of congressional districts. These shifts highlight the limitations of relying on historical electoral margins to predict competitiveness in a changing political environment.
 
 ![Confusion matrix for the logistic regression model predicting congressional district competitiveness in the 2026 midterm elections.](images/confus.png){width=75% fig-align="center"}
 
 The model performed well overall, correctly classifying 73 of the 86 congressional districts in the test set (84.9%). However, it was considerably more effective at identifying noncompetitive districts (90.9%) than competitive districts (65.0%). The model failed to identify seven competitive districts and incorrectly classified six noncompetitive districts as competitive.
 
 ## Partisan Representation and Seat–Vote Gaps
-
 
 ![Changes in state-level partisan representation advantages between the 2024 presidential and 2026 House elections.](images/partisan_1.png){width=75% fig-align="center"}
 
@@ -204,7 +210,7 @@ Georgia, Florida, and Texas, all states with Republican gerrymanders, retained t
 
 ![Largest partisan representation gaps in 2026, comparing Republican congressional seats won with the proportional representation benchmark.](images/partisan_2026.png){width=90% fig-align="center"}
 
-The changes between 2024 and 2026 demonstrate that partisan representation advantages are not necessarily permanent and can be sensitive to shifts in the electoral environment, even over a short period. While some states maintained substantial partisan advantages despite changing electoral conditions, others experienced significant reversals. North Carolina is of particular interest, having experienced a substantial reversal in partisan representation, shifting from approximately 3.8 additional Republican districts relative to the proportional benchmark in 2024 to 2.9 fewer Republican seats in 2026. This suggests that a congressional map designed to secure a substantial Republican majority ultimately backfired under changing electoral conditions.
+The changes between 2024 and 2026 demonstrate that partisan representation advantages are not necessarily permanent and can be sensitive to shifts in the electoral environment, even over a short period. While some states maintained substantial partisan advantages despite changing electoral conditions, others experienced significant reversals. North Carolina is of particular interest, having experienced a substantial reversal in partisan representation, shifting from approximately 3.8 additional Republican districts relative to the proportional benchmark in 2024 to 2.9 fewer Republican seats in 2026. This suggests that a congressional map designed to secure a substantial Republican majority ultimately backfired as electoral conditions changed.
 
 ## When Gerrymandering Backfires
 
@@ -218,13 +224,12 @@ However, North Carolina's Republican-leaning districts were concentrated within 
 
 The figure above shows the electoral breaking points at which the gerrymander's partisan advantage would backfire. Of the four maps, North Carolina is the only one where the gerrymander already broke. However, if the shift were universally 2.4 percentage points toward the Republicans, the map would have held. In an environment where Democrats won the national popular vote by 10 points and 11 points in North Carolina, the Republican gerrymander would have held, and Republicans would have won 10 out of 14 seats, seven more than the three seats they won in November.
 
-Florida's gerrymander was relatively close to breaking. If Florida's popular vote had shifted about 1.5 percentage points, Republicans would have won 15 seats, five fewer than the 20 they won in November. An overall shift of 4.2 points to the Democrats would have broken the gerrymander altogether, with the Democrats winning the majority of seats. Texas's map was also 4.2 points from breaking, and most remarkable of all, it would have taken the Democrats winning Georgia's popular vote by nearly 20 points for the party to win the majority of seats, showcasing the durability of its gerrymander. Despite North Carolina and Georgia both being closely divided swing states, Georgia's gerrymander is much more stable, likely because it gives Democrats five safe seats compared to North Carolina's three, leaving Republicans more room to lose in Georgia.
+Florida's gerrymander was relatively close to breaking. If Florida's popular vote had shifted about 1.5 percentage points, Republicans would have won 15 seats, five fewer than the 20 they won in November. An overall shift of 4.2 points to the Democrats would have broken the gerrymander altogether, with the Democrats winning the majority of seats. Texas's map was also 4.2 points from breaking, and most remarkable of all, it would have taken the Democrats winning Georgia's popular vote by nearly 20 points for the party to win the majority of seats, showcasing the durability of its gerrymander. Although North Carolina and Georgia are both closely divided swing states, Georgia's gerrymander is more stable, likely because it gives Democrats five safe seats compared to North Carolina's three, leaving Republicans more room to lose in Georgia.
 
 ## Conclusion
 
-The project found that partisan advantages embedded in congressional maps can be highly sensitive to changes in the national electoral environment, particularly when a party's advantage relies on maintaining narrow margins across multiple districts. For example, overlooked decisions that are seen as inconsequential can actually have a significant impact, such as the decision to draw three or four safe seats, as was the case for the Republicans in North Carolina. In the end, their decision to draw three seats likely contributed to the gerrymander failing. If North Carolina had followed Georgia's lead, drawing five safe Democratic districts, it might have been more resilient to the electoral shifts observed in 2026.
+The project found that partisan advantages embedded in congressional maps can be highly sensitive to changes in the national electoral environment, particularly when a party's advantage relies on maintaining narrow margins across multiple districts. For example, overlooked decisions that are seen as inconsequential can actually have a significant impact, such as the decision to draw three or four safe seats, as was the case for the Republicans in North Carolina. In the end, their decision to draw three seats likely contributed to the gerrymander failing. If North Carolina had followed Georgia's lead and drawn five safe Democratic districts, it might have been more resilient to the electoral shifts observed in 2026.
 
-Ultimately, partisan advantages are fragile, and an advantage today might look very different a few years from now. Demographic changes also play a role, as shifts in residential patterns and population composition can alter the partisan makeup of congressional districts, transforming previously safe seats into competitive ones. For example, Georgia's 6th and 7th congressional districts, once considered safe Republican seats as late as 2016, had both flipped to the Democrats by 2020, partly reflecting the growth and increasing racial diversity of Atlanta’s suburbs, including the expansion of the Black population ([Brennan Center for Justice, 2021](https://www.brennancenter.org/our-work/research-reports/georgia-redistricting-and-congressional-districts)). Further, shifts in demographic groups are hard to predict, such as the Hispanic shift toward Republicans in 2024 and then back toward Democrats in 2026. Thus, congressional maps should be considered under multiple scenarios over the following decade, rather than based only on the last or next election.
+Ultimately, partisan advantages are fragile, and what looks like an advantage today may look very different a few years from now. Demographic changes also play a role, as shifts in residential patterns and population composition can alter the partisan makeup of congressional districts, transforming previously safe seats into competitive ones. For example, Georgia's 6th and 7th congressional districts, once considered safe Republican seats as late as 2016, had both flipped to the Democrats by 2020, partly reflecting the growth and increasing racial diversity of Atlanta’s suburbs, including the expansion of the Black population [@brennan2021]. Further, shifts in demographic groups are hard to predict, such as the Hispanic shift toward Republicans in 2024 and then back toward Democrats in 2026. Thus, congressional maps should be considered under multiple scenarios over the following decade, rather than based only on the last or next election.
 
-The study also has several limitations worth noting. First, it compares presidential election results against midterm elections, which are not directly equivalent and differ significantly in turnout and who votes. For example, it is very possible that in 2028, many of the significant shifts toward the Democrats will move back toward the Republicans. Another important limitation is that the study does not account for candidate-specific factors, such as incumbency, campaign spending, candidate quality, and local political issues. The simulations also assume uniform partisan swings across districts, whereas actual electoral shifts vary geographically. Future research could compare more elections, include examples beyond the 2020s, and consider other factors such as incumbency and external regional events. 
-
+The study also has several limitations worth noting. First, it compares presidential election results with midterm elections, which are not directly equivalent and differ significantly in turnout and who votes. For example, in 2028, many of the significant shifts toward Democrats could modestly shift back toward Republicans. Another limitation is that the study does not account for candidate-specific factors, such as incumbency, campaign spending, candidate quality, and local political issues, many of which can be difficult to quantify. The simulations also assume uniform partisan swings across districts, whereas actual electoral shifts vary geographically and are also unpredictable. Future research would compare more elections, include examples beyond 2020-26, and consider other factors such as incumbency and external regional events when predicting election results. 

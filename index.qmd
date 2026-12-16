@@ -4,17 +4,18 @@ subtitle: "Evaluating Partisan Advantage and Electoral Vulnerability in U.S. Con
 author: "Mark Rappaport · Georgetown University · DSAN 5000"
 body-classes: homepage
 toc: false
+bibliography: references.bib
 ---
 
 ![2024 to 2026 Shift By Congressional District](images/swing_2024_2026.png)
 
 ## Introduction
 
-Gerrymandering is the practice of manipulating electoral district boundaries to favor one political party. While the practice goes back to the early 19th century, it has picked up steam in recent election cycles with states redrawing maps more frequently and with the intention of squeezing as many seats as possible.
+Gerrymandering is the practice of manipulating electoral district boundaries to favor one political party. While the practice dates back to the early 19th century [@dimunation2024], it has gained momentum in recent election cycles, with states redrawing maps more frequently and aiming to squeeze as many seats as possible.
 
 <b>But what happens when the political environment changes? Can congressional maps designed to maximize partisan advantage become electoral liabilities?</b>
 
-This project examines the relationship between congressional district geography, demographic characteristics, electoral competitiveness, and partisan representation. Using data from 429 congressional districts across 44 states and election results from 2020, 2024, and 2026, the project explores the geographic and demographic characteristics of congressional districts and how partisan advantages emerge, how durable they are, and under what electoral conditions they may falter.
+This project examines how congressional district geography, demographic characteristics, electoral competitiveness, and partisan representation relate. Using data from 429 congressional districts across 44 states and election results from 2020, 2024, and 2026, the project examines congressional district geography and demographics, how partisan advantages emerge, how durable they are, and under what electoral conditions they may falter.
 
 ![The original “Gerry-mander” political cartoon, 1812. Credit: Library of Congress.](images/gerry_final.png){width=40% fig-align="center"}
 
@@ -26,48 +27,19 @@ This project examines the relationship between congressional district geography,
 - Can congressional districts be grouped into distinct geographic and demographic profiles through clustering?
 - To what extent can geographic and demographic characteristics explain electoral competitiveness, and which factors are statistically significant?
 - How do statewide electoral preferences translate into congressional representation?
-- How does the geographic distribution of voters and the construction of electoral districts influence partisan representation, district competitiveness, and electoral risk?
+- How do the geographic distribution of voters and the construction of electoral districts influence partisan representation, district competitiveness, and electoral risk?
 
 ## Literature Review
 
-### Political Geography and Electoral Bias
+#### Political Geography and Electoral Bias
+@chen2013 define an important distinction between intentional and unintentional gerrymandering. Using automated redistricting simulations, they argue that voters' geographic concentration can produce partisan advantages even when they are unintended. This connects to outcomes such as Massachusetts, where a disproportionate seat share does not establish a pattern of intentional gerrymandering. Instead, representation gaps provide evidence of a partisan advantage. @chen2013 also suggest that compactness does not necessarily guarantee partisan fairness and proportionality.
 
-- Chen and Rodden (2013)
-- Geographic concentration of voters and its relationship
-  with partisan electoral bias.
-- Relevance: district geography, voter density, and
-  partisan representation.
+For example, Florida's 2026 congressional map contains relatively compact congressional districts. However, it is far from proportional, with Republicans winning eight more seats than they would have under proportional representation in 2024 (12 instead of 4) and six more in 2026 (14 instead of 8). A compact map does not imply fairness, nor does a map that produces disproportionate seat outcomes imply intentional gerrymandering in favor of one party or another, since a state's geography can make drawing a proportionate map difficult.
 
-### Measuring Partisan Advantage
+#### Measuring Partisan Advantage and Electoral Vulnerability
 
-- McGhee (2014)
-- Measurement of partisan bias in single-member
-  electoral districts.
-- Relevance: evaluating the magnitude and durability
-  of partisan advantages.
+@mcghee2014 examines alternative approaches to measuring partisan bias and electoral efficiency in single-member electoral districts. McGhee argues that votes can be wasted when cast for a losing candidate or when they exceed the threshold required for victory. For example, Republicans in Florida won 20 out of 28 seats in 2026, including four districts by less than a point. Applying McGhee's framework, although Florida's gerrymander left several seats vulnerable, the party still retained them, and Republicans converted votes into seats very efficiently.
 
-### The Efficiency Gap
+McGhee also argues that gerrymanders and redistricting are very unpredictable and can change in unexpected ways over time. For example, in 1991, Florida Democrats redrew state legislative maps to gain more seats. However, by the end of the decade, Republicans held the edge [@mcghee2014, p. 74]. This translates directly into contemporary congressional maps. While Texas's map, for example, currently appears to favor Republicans substantially, it is difficult to predict what electoral outcomes the same map might produce a decade from now, and whether that partisan advantage, so strong today, could eventually erode or even reverse, especially as the state's demographics continue to change.
 
-- Stephanopoulos and McGhee (2015)
-- Measuring partisan advantage through wasted votes,
-  packing, and cracking.
-- Relevance: evaluating partisan asymmetry and
-  changes in electoral advantage.
-
-## References
-
-Chen, J., & Rodden, J. (2013). Unintentional
-gerrymandering: Political geography and electoral
-bias in legislatures. *Quarterly Journal of Political
-Science, 8*(3), 239–269.
-[Publication](https://doi.org/10.1561/100.00012033)
-
-McGhee, E. (2014). Measuring partisan bias in
-single-member district electoral systems.
-*Legislative Studies Quarterly, 39*(1), 55–85.
-[Publication](https://doi.org/10.1111/lsq.12033)
-
-Stephanopoulos, N. O., & McGhee, E. M. (2015).
-Partisan gerrymandering and the efficiency gap.
-*University of Chicago Law Review, 82*(2), 831–900.
-[Publication](https://chicagounbound.uchicago.edu/uclrev/vol82/iss2/4/)
+Building on electoral vulnerability, @goedert2017 studies 40 years of congressional elections, including several elections held under deliberately partisan gerrymandered maps. Goedert found that partisan gerrymanders can unintentionally increase general competitiveness across districts as the political environment shifts. Dubbed a "dummymander" by @grofman2005, the phenomenon of drawing districts to be safe for one party, only to produce the opposite effect, is quite common. They also argue that partisan maps that spread a party’s loyal voters too thin across several districts provide fertile ground for “dummymanders” [@grofman2005, p. 183-184]. Building on this literature, this project examines how district geography, demographics, and historical electoral results relate to competitiveness, while evaluating the vulnerability of partisan advantages.

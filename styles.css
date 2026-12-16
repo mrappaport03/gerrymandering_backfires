@@ -99,3 +99,11 @@ figcaption {
 #quarto-sidebar {
     background-color: transparent !important;
 }
+
+#quarto-appendix {
+    background-color: transparent !important;
+}
+
+#quarto-appendix .quarto-appendix-contents {
+    background-color: transparent !important;
+}

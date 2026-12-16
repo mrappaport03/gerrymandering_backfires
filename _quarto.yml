@@ -8,6 +8,7 @@ project:
     - technical/data-cleaning.ipynb
     - technical/eda-unsupervised.ipynb
     - technical/supervised-learning.ipynb
+    - technical/partisan-analysis.ipynb
     - technical/llm-usage.qmd
     - technical/progress-log.qmd
     - about.qmd

@@ -5,7 +5,7 @@ toc: false
 
 ## Background
 
-Mark Rappaport is a student at Georgetown University, pursuing a master’s degree in Data Science and Analytics. Mark is especially interested in sports, especially, baseball, basketball, and football, as well as politics, government, elections, and public transportion.
+Mark Rappaport is a student at Georgetown University, pursuing a master’s degree in Data Science and Analytics. Mark is particularly interested in sports, including baseball, basketball, and football, as well as politics, government, elections, and public transportation. Mark is passionate about applying data science and analytics to understand better underlying trends that can inform high-level decision-making across these industries.
 
 ## Education
 
