@@ -19,7 +19,7 @@ The project integrates historical election results, demographic data, and congre
 
 ## Project Website
 
-[View the full analysis and findings](INSERT_WEBSITE_URL)
+[View the full analysis and findings](https://mrappaport03.github.io/gerrymandering_backfires/)
 
 ## Data Sources
 
@@ -64,6 +64,10 @@ Additional information on data sources, processed datasets, feature engineering,
 ## Reproducibility
 
 The technical notebooks document the procedures used for data collection, cleaning, feature engineering, statistical analysis, and machine learning.
+
+The individual notebooks are organized by analytical method for ease of navigation and may depend on variables created in earlier stages of the analytical workflow. The [comprehensive analysis notebook](technical/full-analysis.ipynb) consolidates these analytical procedures into a single notebook.
+
+Data collection and preparation procedures are documented separately in the relevant technical notebooks.
 
 Instructions for downloading excluded datasets and accessing compressed files are provided in the [Data README](data/README.md).
 
