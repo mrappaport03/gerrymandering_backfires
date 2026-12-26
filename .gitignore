@@ -1,9 +1,7 @@
-data/raw/
-data/processed/
-
 # Quarto generated files
 .quarto/
 _site/
+**/*.quarto_ipynb
 
 # Python and Jupyter
 __pycache__/
@@ -15,5 +13,13 @@ __pycache__/
 
 # Credentials
 .env
-/.quarto/
-**/*.quarto_ipynb
+
+# Original project and backups
+originals/
+
+# Large uncompressed datasets
+precincts-with-results.topojson
+data/processed/complete_merged.csv
+data/processed/district_geo.csv
+data/processed/feature_eng_df.csv
+data/processed/feature/district_geo_feature.csv
